@@ -1,4 +1,4 @@
-# Learning Amp
+# Learning Amp with Sean
 
 A project for learning and experimenting with Amp, the AI coding agent.
 
